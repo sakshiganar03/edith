@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EDITH - Enhanced Defense Intelligence Terminal Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%235A67D8'><circle cx='12' cy='12' r='10'/><path d='M12 6v6l4 2'/></svg>" type="image/svg+xml">
+</head>
+<body>
+    <div class="grid-pattern"></div>
+
+    <div class="container">
+        <header class="header">
+            <div class="logo logo-anim">EDITH</div>
+            <p class="subtitle">Enhanced Interface For Transparent Holography</p>
+            <p class="tagline">"Developed by sakshi" - Powered by Gemini AI</p>
+        </header>
+
+        <main class="terminal-window terminal-window-anim">
+            <div class="terminal-header">
+                <div class="terminal-buttons">
+                    <div class="terminal-button red"></div>
+                    <div class="terminal-button yellow"></div>
+                    <div class="terminal-button green"></div>
+                </div>
+                <h2 class="terminal-title">Gemini AI Assistant</h2>
+            </div>
+
+            <form id="query-form" class="input-section">
+                <label for="query-input" class="input-label">Enter Query:</label>
+                <div class="input-container">
+                    <input type="text" id="query-input" class="query-input" placeholder="Ask EDITH anything..." required autocomplete="off">
+                    <button type="submit" id="submit-btn" class="submit-btn">
+                        <span>Execute</span>
+                    </button>
+                </div>
+            </form>
+
+            <div id="response-area" class="response-area">
+                <!-- Response will be injected here by JavaScript -->
+            </div>
+        </main>
+    </div>
+
+    <footer class="status-bar">
+        <div class="status-item">
+            <div class="status-dot status-dot-anim"></div>
+            <span>System Online</span>
+        </div>
+        <div class="status-item">
+            <span>EDITH v3.0 | Secure Proxy | Vercel</span>
+        </div>
+        <div class="status-item">
+            <span>Ready for Commands</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

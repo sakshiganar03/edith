@@ -1,0 +1,12 @@
+{
+  "name": "edith-vercel-project",
+  "version": "1.0.0",
+  "description": "A web interface for Gemini AI with a secure Vercel proxy.",
+  "main": "api/gemini.js",
+  "private": true,
+  "scripts": {
+    "start": "vercel dev"
+  },
+  "author": "sakshi",
+  "license": "ISC"
+}
